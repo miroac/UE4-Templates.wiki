@@ -1,3 +1,3 @@
 This page will cover the naming conventions used in the Template Project as well as recommended naming conventions for your projects going forward.
 
-NOTE: This does not require you to rename any source assets, as naming conventions for publishing source files can change from studio to studio, from contractors, or from external sources. It is recommended that when importing assets into Unreal that you follow naming conventions for assets inside the editor.
+**NOTE:** This does not require you to rename any source assets, as naming conventions for publishing source files can change from studio to studio, from contractors, or from external sources. It is recommended that when importing assets into Unreal that you follow naming conventions for assets inside the editor.
