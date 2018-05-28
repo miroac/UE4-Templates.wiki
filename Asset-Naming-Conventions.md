@@ -32,3 +32,44 @@ The type of variations to expect per asset type will be listed in the section sp
 ***
 
 # Asset Folders
+
+Below we will list the folders for a standard project then the sub-folders you will create when making a new asset.
+
+## General Folders
+
+All folder paths listed below start from the Content Folder so Content/ will be omitted from the Folder Path section of the table below:
+
+| Folder Path | Folder Description |
+| --- | --- |
+| Base/ | |
+| .../Blueprints/ | |
+| .../Materials/ | |
+| .../.../Collections/ | |
+| .../.../Functions/ | |
+| .../.../Layers/ | |
+| .../.../Master/ | |
+| .../Textures/ | |
+| Characters/ | |
+| .../NPC/ | |
+| .../Player/ | |
+| Cinematics/ | |
+| Dev/ | This folder is for storing assets used as helpers for tools created in the engine. This folder is for in editor use assets only. |
+| Effects/ | |
+| Environment/ | |
+| .../Background/ | |
+| .../Buildings/ | |
+| .../Foliage/ | |
+| .../HDR/ | |
+| .../Landscapes/ | |
+| .../Props/ | |
+| .../Sky/ | |
+| .../Water/ | |
+| Gameplay/ | |
+| Maps | |
+| Marketplace/ | |
+| PostProcess/ | |
+| Sound/ | |
+| UI/ | |
+| Vehicles/ | |
+| Weapons/ | |
+
