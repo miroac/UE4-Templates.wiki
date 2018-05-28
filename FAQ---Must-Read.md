@@ -19,3 +19,7 @@ A. In the folder Content/Maps/MaterialPreview there is a map called "MatPreview"
 Q. Is there a template without the Source requirements?
 
 A. At this stage no, but if this is required we can create one with the Substance Source files removed and leave the Material Layers behind. In the training videos we show how to Instance a Material Layer base file, so we would leave the base layers and you could instance them out as needed for your project.
+
+Q. Why are Naming Conventions inside Unreal so important?
+
+A. When you go to publish your game/project into an executable project, there is a character limit for the files. So if your internal naming convention follows something like "AssetType_FileType_TileName_CharacterName_UserName" you are adding unnecessary characters to your asset name inside Unreal. The conventions help to minimize and rationalize the name of an asset, and will reduce the chance of character limit errors when building the final product.
