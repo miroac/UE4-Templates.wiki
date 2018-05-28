@@ -10,3 +10,9 @@ Each asset name will follow the same basic format:
 
 **_AssetType_** _ **_AssetName_** _ **_UniqueID#_** _ **_AssetVariation_**
 
+| Asset Type | Asset Name | Unique ID # | Asset Variation | Full Name | Description |
+| --- | --- | --- | --- | --- | --- |
+| SM | Brick | 01 | N/A | SM_Brick_01 | First brick static mesh |
+| SM | Brick | 02 | N/A | SM_Brick_01 | Second brick static mesh |
+| T | Brick | 01 | D | T_Brick_01_D | First brick diffuse texture |
+| T | Brick | 01 | N | T_Brick_01_N | First brick normal texture |
