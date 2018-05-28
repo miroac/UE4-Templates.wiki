@@ -10,5 +10,3 @@ Each asset name will follow the same basic format:
 
 **_AssetType_** _ **_AssetName_** _ **_UniqueID#_** _ **_AssetVariation_**
 
-| Test | Test | Test |
-
