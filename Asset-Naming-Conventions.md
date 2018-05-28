@@ -27,3 +27,8 @@ As shown above, not all asset will require a variation type as the Brick Static 
 
 The type of variations to expect per asset type will be listed in the section specifically for the asset type in question later in this document.
 
+***
+
+***
+
+# Asset Folders
