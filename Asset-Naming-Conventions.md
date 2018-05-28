@@ -4,6 +4,10 @@ This page will start with the general structure of naming conventions, the folde
 
 **NOTE:** This does not require you to rename any source assets, as naming conventions for publishing source files can change from studio to studio, from contractors, or from other external sources. It is highly recommended that when importing assets into Unreal that you follow naming conventions for assets inside the editor to reduce the naming size and rationalize your asset names.
 
+***
+
+***
+
 # Standard Conventions
 
 Each asset name will follow the same basic format:
@@ -22,3 +26,4 @@ E.g.
 As shown above, not all asset will require a variation type as the Brick Static Mesh just required a version update, not a variation update.
 
 The type of variations to expect per asset type will be listed in the section specifically for the asset type in question later in this document.
+
