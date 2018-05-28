@@ -10,9 +10,15 @@ Each asset name will follow the same basic format:
 
 **_AssetType_** _ **_AssetName_** _ **_UniqueID#_** _ **_AssetVariation_**
 
+E.g.
+
 | Asset Type | Asset Name | Unique ID # | Asset Variation | Full Name | Description |
 | --- | --- | --- | --- | --- | --- |
 | SM | Brick | 01 | N/A | SM_Brick_01 | First brick static mesh |
 | SM | Brick | 02 | N/A | SM_Brick_01 | Second brick static mesh |
 | T | Brick | 01 | D | T_Brick_01_D | First brick diffuse texture |
 | T | Brick | 01 | N | T_Brick_01_N | First brick normal texture |
+
+As shown above, not all asset will require a variation type as the Brick Static Mesh just required a version update, not a variation update.
+
+The type of variations to expect per asset type will be listed in the section specifically for the asset type in question later in this document.
