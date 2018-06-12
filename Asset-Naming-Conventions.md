@@ -25,6 +25,13 @@ E.g.
 
 As shown above, not all asset will require a variation type as the Brick Static Mesh just required a version update, not a variation update.
 
+So the full file name for the above assets would look like the following:
+
+* SM_Brick_01
+* SM_Brick_02
+* T_Brick_01_D
+* T_Brick_01_N
+
 The type of variations to expect per asset type will be listed in the section specifically for the asset type in question later in this document.
 
 ***
