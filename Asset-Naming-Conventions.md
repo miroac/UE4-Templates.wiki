@@ -72,11 +72,11 @@ All folder paths listed below start from the Content Folder so Content/ will be 
 | .../Sky/ | Use this folder for Sky Materials and Textures |
 | .../Water/ | Use this folder for Water Materials and Textures |
 | Gameplay/ | This folder is for all your Gameplay elements for any runtime |
-| Maps | |
-| Marketplace/ | |
+| Maps | This folder is for storing your persistent and sublevels |
+| Marketplace/ | It is recommended that you use this folder for storing and marketplace assets so that it doesn't conflict or double up folders in your primary folders |
 | PostProcess/ | This is for storing any post process materials, blueprint controllers and textures |
 | Sound/ | For storing any sound and any other sound related assets |
-| UI/ |  |
-| Vehicles/ | |
-| Weapons/ | |
+| UI/ | This folder is for the UI assets such as UMG, textures, materials and even sound files |
+| Vehicles/ | This folder is for storing your vehicle meshes, materials and textures |
+| Weapons/ | This folder is for storing your weapon meshes, materials and textures |
 
