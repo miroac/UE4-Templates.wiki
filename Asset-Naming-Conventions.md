@@ -60,7 +60,7 @@ All folder paths listed below start from the Content Folder so Content/ will be 
 | .../NPC/ | |
 | .../Player/ | |
 | Cinematics/ | |
-| Dev/ | This folder is for storing assets used as helpers for tools created in the engine. This folder is for in editor use assets only. |
+| Dev/ | This folder is for storing assets used as helpers for tools created in the engine. This folder is for in editor use assets only. This folder can also be used for personal experimentation folders for use user |
 | Effects/ | |
 | Environment/ | |
 | .../Background/ | |
