@@ -48,14 +48,14 @@ All folder paths listed below start from the Content Folder so Content/ will be 
 
 | Folder Path | Folder Description |
 | --- | --- |
-| Base/ | |
-| .../Blueprints/ | |
-| .../Materials/ | |
-| .../.../Collections/ | |
-| .../.../Functions/ | |
-| .../.../Layers/ | |
-| .../.../Master/ | |
-| .../Textures/ | |
+| Base/ | These folders are for storing assets used throughout the project |
+| .../Blueprints/ | Here you will store universal Blueprints like Gamemodes and Game Instances |
+| .../Materials/ | This will be where you store any master materials, functions, collections and material layers. |
+| .../.../Collections/ | For all your material collection needs |
+| .../.../Functions/ | For all your custom material functions |
+| .../.../Layers/ | For all your Material Layers and their associated textures |
+| .../.../Master/ | For storing all your Master Materials |
+| .../Textures/ | For storing generic textures like noises that will be used in multiple materials |
 | Characters/ | |
 | .../NPC/ | |
 | .../Player/ | |
