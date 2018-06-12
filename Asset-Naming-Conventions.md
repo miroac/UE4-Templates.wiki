@@ -84,10 +84,37 @@ All folder paths listed below start from the Content Folder so Content/ will be 
 
 ## Sub-folder Directories
 
+## Marketplace Assets
+
 ***
 
 ***
 
 # Asset Types
+
+## Meshes
+
+This section will outline the naming conventions for the standard types of Meshes/Geometry you would use in the editor.
+
+The standard naming convention for these assets are as follows:
+
+**_AssetType_** _ **_AssetName_** _ **_UniqueID#_** _ **_AssetVariation_**
+
+| Asset Type | Asset Name | Unique ID # | Asset Variation | Description |
+| --- | --- | --- | --- | --- |
+| SM | ExampleName | 01 | N/A | This is for Static Mesh assets |
+| DM | ExampleName | 01 | N/A | This is for Destructible Mesh assets |
+| SK | ExampleName | 01 | N/A | This is for Skeletal Mesh assets that are assigned to a skeleton |
+| SM | ExampleName | 01 | Skeleton | This is for Skeleton assets |
+| SM | ExampleName | 01 | PhysicsAsset | This is for Physics Assets that are assigned to a skeleton |
+| SM | ExampleName | 01 | N/A | This is for Static Mesh assets |
+
+### Static Meshes
+
+### Destruction Meshes
+
+### Skeletal Meshes
+
+### Alembic Caches
 
 
