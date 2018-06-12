@@ -56,27 +56,27 @@ All folder paths listed below start from the Content Folder so Content/ will be 
 | .../.../Layers/ | For all your Material Layers and their associated textures |
 | .../.../Master/ | For storing all your Master Materials |
 | .../Textures/ | For storing generic textures like noises that will be used in multiple materials |
-| Characters/ | |
-| .../NPC/ | |
-| .../Player/ | |
-| Cinematics/ | |
+| Characters/ | Here you will store all the character meshes, materials, textures and blueprints |
+| .../NPC/ | This is for NPC and non-hero characters |
+| .../Player/ | This is characters controlled by the player and other hero/main characters |
+| Cinematics/ | This is for storing your cinematic Animation Sequences |
 | Dev/ | This folder is for storing assets used as helpers for tools created in the engine. This folder is for in editor use assets only. This folder can also be used for personal experimentation folders for use user |
-| Effects/ | |
-| Environment/ | |
-| .../Background/ | |
-| .../Buildings/ | |
-| .../Foliage/ | |
-| .../HDR/ | |
-| .../Landscapes/ | |
-| .../Props/ | |
-| .../Sky/ | |
-| .../Water/ | |
-| Gameplay/ | |
+| Effects/ | This folder is for storing your particle systems, particle materials and any specific particle textures |
+| Environment/ | This folder is for all your environment models and is broken into sub-sections for organisation |
+| .../Background/ | Use this folder for background elements |
+| .../Buildings/ | Use this folder for buildings and structural elements |
+| .../Foliage/ | Use this folder for all your foliage |
+| .../HDR/ | Use this folder for HDR images |
+| .../Landscapes/ | Use this folder for Landscape Materials and Textures |
+| .../Props/ | Use this folder for smaller props |
+| .../Sky/ | Use this folder for Sky Materials and Textures |
+| .../Water/ | Use this folder for Water Materials and Textures |
+| Gameplay/ | This folder is for all your Gameplay elements for any runtime |
 | Maps | |
 | Marketplace/ | |
-| PostProcess/ | |
-| Sound/ | |
-| UI/ | |
+| PostProcess/ | This is for storing any post process materials, blueprint controllers and textures |
+| Sound/ | For storing any sound and any other sound related assets |
+| UI/ |  |
 | Vehicles/ | |
 | Weapons/ | |
 
