@@ -80,3 +80,14 @@ All folder paths listed below start from the Content Folder so Content/ will be 
 | Vehicles/ | This folder is for storing your vehicle meshes, materials and textures |
 | Weapons/ | This folder is for storing your weapon meshes, materials and textures |
 
+## Maps
+
+## Sub-folder Directories
+
+***
+
+***
+
+# Asset Types
+
+
