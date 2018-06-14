@@ -7,3 +7,5 @@ Before proceeding you must read the [FAQ](https://github.com/miroac/UE4-Template
 ![test](https://github.com/miroac/UE4-Templates.wiki.git/Images/TestImage.png)
 
 [[https://github.com/miroac/UE4-Templates.wiki.git/Images/TestImage.png|alt=TestImage]]
+
+![testimage](https://user-images.githubusercontent.com/10668383/41386172-732a9000-6fc3-11e8-817a-c4e8df7c12b6.png)
