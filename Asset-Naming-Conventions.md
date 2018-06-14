@@ -129,6 +129,8 @@ An example of this can be seen in the images below as they would be organised in
 
 ## Marketplace Assets
 
+Marketplace Packs should be deliberately separated from the rest of the project so that you can keep your projects organised without multiple overlapping folder structures causing conflicts.
+
 ***
 
 ***
