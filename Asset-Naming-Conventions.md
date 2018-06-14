@@ -99,10 +99,9 @@ Depending on your project and needs you should setup a naming convention that ma
 
 The above examples followed the naming convention shown below:
 
-# Map Folder # _ # Map Type #
-
-# Scene 01 # _ # MasterMap #
-# Sc_01 # _ # MasterMap #
+** Map Folder ** _ ** Map Type **
+** Scene 01 ** _ ** MasterMap **
+** Sc_01 ** _ ** MasterMap **
 
 ## Sub-folder Directories
 
