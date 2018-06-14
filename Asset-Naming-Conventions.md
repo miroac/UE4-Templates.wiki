@@ -85,13 +85,13 @@ All folder paths listed below start from the Content Folder so Content/ will be 
 Maps should be organised together with their Master Level and all their associated Sub-Levels.
 
 An example of this can be found below:
-
-| .../Maps/Scene_01/Sc_01_MasterMap | |
-| .../Maps/Scene_01/Sc_01_Terrain | |
-| .../Maps/Scene_01/Sc_01_Buildings | |
-| .../Maps/Scene_01/Sc_01_Lighting | |
-| .../Maps/Scene_01/Sc_01_Props | |
-| .../Maps/Scene_01/Sc_01_Effects | |
+| --- |
+| .../Maps/Scene_01/Sc_01_MasterMap |
+| .../Maps/Scene_01/Sc_01_Terrain |
+| .../Maps/Scene_01/Sc_01_Buildings |
+| .../Maps/Scene_01/Sc_01_Lighting |
+| .../Maps/Scene_01/Sc_01_Props |
+| .../Maps/Scene_01/Sc_01_Effects |
 
 ## Sub-folder Directories
 
