@@ -95,6 +95,15 @@ An example of this can be found below:
 | .../Maps/Scene_01/Sc_01_Props |
 | .../Maps/Scene_01/Sc_01_Effects |
 
+Depending on your project and needs you should setup a naming convention that makes sense to your team/project requirements.
+
+The above examples followed the naming convention shown below:
+
+# Map Folder # _ # Map Type #
+
+# Scene 01 # _ # MasterMap #
+# Sc_01 # _ # MasterMap #
+
 ## Sub-folder Directories
 
 ## Marketplace Assets
