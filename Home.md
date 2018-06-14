@@ -3,5 +3,3 @@ This wiki is to explain the folder structure and naming conventions used in thes
 Due to the development of the new material layering system these template will be starting from version 4.19 to incorporate them into the template builds.
 
 Before proceeding you must read the [FAQ](https://github.com/miroac/UE4-Templates/wiki/FAQ---Must-Read) to ensure that you will not have any issues using any of these templates.
-
-[[images/test.png]]
