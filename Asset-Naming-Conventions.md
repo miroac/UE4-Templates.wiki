@@ -99,11 +99,11 @@ Depending on your project and needs you should setup a naming convention that ma
 
 The above examples followed the naming convention shown below:
 
-**_Map Folder_** _ **_Map Type_**
+**_Map Folder_** _ **_Map Type_** - Naming Convention
 
-**_Scene 01_** _ **_MasterMap_**
+**_Scene 01_** _ **_MasterMap_** - Breakdown of Master Map
 
-**_Sc_01_** _ **_MasterMap_**
+**_Sc_01_** _ **_MasterMap_** - Master Map with abbreviations
 
 ## Sub-folder Directories
 
