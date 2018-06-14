@@ -107,6 +107,26 @@ The above examples followed the naming convention shown below:
 
 ## Sub-folder Directories
 
+Each asset will have a main folder and a number of sub-folders based on what is required for that asset.
+
+The sub-folders that you would create under the main folder for an asset can be found below:
+
+| Main Folder Name | Sub-Folder Name | Assets to Store |
+| --- | --- | --- | --- |
+| ExampleName | Animations | |
+
+Using some common sense it is obvious that the Main Folder could be for a specifically individual asset such as "Hero Character" or "Hero Statue", but it could also be used for grouping assets together that relate to each other such as "Swords", "Rocks", "Walls", etc.
+
+An example of this can be seen in the images below as they would be organised in the Editor:
+
+**_Individual:_***
+
+[[images/singlefolders.gif]]
+
+**_Grouped:_**
+
+[[images/groupfolders.gif]]
+
 ## Marketplace Assets
 
 ***
