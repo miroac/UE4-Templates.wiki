@@ -119,7 +119,7 @@ Using some common sense it is obvious that the Main Folder could be for a specif
 
 An example of this can be seen in the images below as they would be organised in the Editor:
 
-**_Individual:_***
+**_Individual:_**
 
 [[images/singlefolders.gif]]
 
