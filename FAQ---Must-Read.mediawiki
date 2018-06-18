@@ -6,7 +6,7 @@ Below are essential FAQ details that all users of this repository must read befo
 
 '''Q.''' Why is a valid Substance License essential?
 
-A. Many of the Textures used to create the Material Layers are straight exports from the Substance Source Library. If you do not have a valid Substance License and have not redeemed your Source points to purchase the related Source Substance files, you are not legally allowed to make use of the related Material Layers.
+'''A.''' Many of the Textures used to create the Material Layers are straight exports from the Substance Source Library. If you do not have a valid Substance License and have not redeemed your Source points to purchase the related Source Substance files, you are not legally allowed to make use of the related Material Layers.
 
 '''Q.''' If I replace the textures used, can I use the Material Layers?
 
