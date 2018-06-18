@@ -49,7 +49,9 @@ E.g.
 | T_Brick_01_D
 | First brick diffuse texture
 |-
-| T | Brick | 01
+| T
+| Brick 
+| 01
 | N 
 | T_Brick_01_N
 | First brick normal texture
@@ -78,39 +80,103 @@ Below we will list the folders for a standard project then the sub-folders you w
 
 All folder paths listed below start from the Content Folder so Content/ will be omitted from the Folder Path section of the table below:
 
-| Folder Path | Folder Description |
-| --- | --- |
-| Base/ | These folders are for storing assets used throughout the project |
-| .../Blueprints/ | Here you will store universal Blueprints like Gamemodes and Game Instances |
-| .../Materials/ | This will be where you store any master materials, functions, collections and material layers. |
-| .../.../Collections/ | For all your material collection needs |
-| .../.../Functions/ | For all your custom material functions |
-| .../.../Layers/ | For all your Material Layers and their associated textures |
-| .../.../Master/ | For storing all your Master Materials |
-| .../Textures/ | For storing generic textures like noises that will be used in multiple materials |
-| Characters/ | Here you will store all the character meshes, materials, textures and blueprints |
-| .../NPC/ | This is for NPC and non-hero characters |
-| .../Player/ | This is characters controlled by the player and other hero/main characters |
-| Cinematics/ | This is for storing your cinematic Animation Sequences |
-| Dev/ | This folder is for storing assets used as helpers for tools created in the engine. This folder is for in editor use assets only. This folder can also be used for personal experimentation folders for use user |
-| Effects/ | This folder is for storing your particle systems, particle materials and any specific particle textures |
-| Environment/ | This folder is for all your environment models and is broken into sub-sections for organisation |
-| .../Background/ | Use this folder for background elements |
-| .../Buildings/ | Use this folder for buildings and structural elements |
-| .../Foliage/ | Use this folder for all your foliage |
-| .../HDR/ | Use this folder for HDR images |
-| .../Landscapes/ | Use this folder for Landscape Materials and Textures |
-| .../Props/ | Use this folder for smaller props |
-| .../Sky/ | Use this folder for Sky Materials and Textures |
-| .../Water/ | Use this folder for Water Materials and Textures |
-| Gameplay/ | This folder is for all your Gameplay elements for any runtime |
-| Maps | This folder is for storing your persistent and sublevels |
-| Marketplace/ | It is recommended that you use this folder for storing and marketplace assets so that it doesn't conflict or double up folders in your primary folders |
-| PostProcess/ | This is for storing any post process materials, blueprint controllers and textures |
-| Sound/ | For storing any sound and any other sound related assets |
-| UI/ | This folder is for the UI assets such as UMG, textures, materials and even sound files |
+{| class="wikitable"
+|-
+! scope="col"| Folder Path 
+! scope="col"| Folder Description 
+|-
+| Base/
+| These folders are for storing assets used throughout the project
+|-
+| .../Blueprints/
+| Here you will store universal Blueprints like Gamemodes and Game Instances
+|-
+| .../Materials/
+| This will be where you store any master materials, functions, collections and material layers.
+|-
+| .../.../Collections/
+| For all your material collection needs
+|-
+| .../.../Functions/
+| For all your custom material functions
+|-
+| .../.../Layers/
+| For all your Material Layers and their associated textures
+|-
+| .../.../Master/
+| For storing all your Master Materials
+|-
+| .../Textures/
+| For storing generic textures like noises that will be used in multiple materials
+|-
+| Characters/
+| Here you will store all the character meshes, materials, textures and blueprints
+|-
+| .../NPC/
+| This is for NPC and non-hero characters
+|-
+| .../Player/
+| This is characters controlled by the player and other hero/main characters
+|-
+| Cinematics/
+| This is for storing your cinematic Animation Sequences
+|-
+| Dev/
+| This folder is for storing assets used as helpers for tools created in the engine. This folder is for in editor use assets only. This folder can also be used for personal experimentation folders for use user
+|-
+| Effects/
+| This folder is for storing your particle systems, particle materials and any specific particle textures
+|-
+| Environment/
+| This folder is for all your environment models and is broken into sub-sections for organisation
+|-
+| .../Background/
+| Use this folder for background elements
+|-
+| .../Buildings/
+| Use this folder for buildings and structural elements
+|-
+| .../Foliage/
+| Use this folder for all your foliage
+|-
+| .../HDR/
+| Use this folder for HDR images
+|-
+| .../Landscapes/
+| Use this folder for Landscape Materials and Textures
+|-
+| .../Props/
+| Use this folder for smaller props
+|-
+| .../Sky/
+| Use this folder for Sky Materials and Textures
+|-
+| .../Water/
+| Use this folder for Water Materials and Textures 
+|-
+| Gameplay/
+| This folder is for all your Gameplay elements for any runtime 
+|-
+| Maps |
+This folder is for storing your persistent and sublevels 
+|-
+| Marketplace/
+| It is recommended that you use this folder for storing and marketplace assets so that it doesn't conflict or double up folders in your primary folders 
+|-
+| PostProcess/
+| This is for storing any post process materials, blueprint controllers and textures 
+|-
+| Sound/
+| For storing any sound and any other sound related assets 
+|-
+| UI/
+| This folder is for the UI assets such as UMG, textures, materials and even sound files 
+|-
 | Vehicles/ | This folder is for storing your vehicle meshes, materials and textures |
-| Weapons/ | This folder is for storing your weapon meshes, materials and textures |
+|-
+| Weapons/
+| This folder is for storing your weapon meshes, materials and textures
+|}
 
 == Maps ==
 
