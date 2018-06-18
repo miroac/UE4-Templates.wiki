@@ -12,6 +12,12 @@ This page will start with the general structure of naming conventions, the folde
 
 * [General Folders](https://github.com/miroac/UE4-Templates/wiki/Asset-Naming-Conventions#general-folders)
 
+* [Maps](https://github.com/miroac/UE4-Templates/wiki/Asset-Naming-Conventions#maps)
+
+* [Sub-Folders](https://github.com/miroac/UE4-Templates/wiki/Asset-Naming-Conventions#sub-folder-directories)
+
+* [Marketplace Assets](https://github.com/miroac/UE4-Templates/wiki/Asset-Naming-Conventions#marketplace-assets)
+
 
 ***
 
