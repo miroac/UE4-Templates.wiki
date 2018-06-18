@@ -4,7 +4,7 @@ This page will start with the general structure of naming conventions, the folde
 
 **NOTE:** This does not require you to rename any source assets, as naming conventions for publishing source files can change from studio to studio, from contractors, or from other external sources. It is highly recommended that when importing assets into Unreal that you follow naming conventions for assets inside the editor to reduce the naming size and rationalize your asset names.
 
-#### Contents
+''' Contents '''
 
 **[Standard Conventions](https://github.com/miroac/UE4-Templates/wiki/Asset-Naming-Conventions#standard-conventions)**
 
