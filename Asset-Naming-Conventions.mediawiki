@@ -332,15 +332,15 @@ SM_Fence_01
 
 The Unique ID number is only necessary if you are going to have multiple versions of a similar type like below:
 
-SM_Brick_01
+* SM_Brick_01
 
-SM_Brick_02
+* SM_Brick_02
 
 But if it is a unique item you can simply exclude the Unique ID number like below:
 
-SM_Hero
+* SM_Hero
 
-SM_GoddessStatue
+* SM_GoddessStatue
 
 === Destruction Meshes ===
 
