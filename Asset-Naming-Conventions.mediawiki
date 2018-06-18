@@ -21,12 +21,12 @@ E.g.
 
 {| 
 |- 
-!style="text-align:right;"| Asset Type
+!| Asset Type
 !| Asset Name
 !| Unique ID #
 !| Asset Variation
 !| Full Name
-!| Description
+!style="text-align:right;"| Description
 |-
 | SM
 | Brick
