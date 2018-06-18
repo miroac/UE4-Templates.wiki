@@ -68,11 +68,11 @@ So the full file name for the above assets would look like the following:
 
 The type of variations to expect per asset type will be listed in the section specifically for the asset type in question later in this document.
 
-***
+---
 
-***
+---
 
-# Asset Folders
+= Asset Folders =
 
 Below we will list the folders for a standard project then the sub-folders you will create when making a new asset.
 
