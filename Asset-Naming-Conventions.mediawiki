@@ -323,6 +323,19 @@ The standard naming convention for these assets are as follows:
 
 === Static Meshes ===
 
+Static Meshes follow a rather simple format as shown below:
+
+{|
+|-
+| SM
+| Example Name
+| Variation Number
+|}
+
+Eg.
+
+SM_Fence_01
+
 === Destruction Meshes ===
 
 === Skeletal Meshes ===
