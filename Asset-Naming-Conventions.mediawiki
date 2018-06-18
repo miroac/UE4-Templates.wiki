@@ -26,7 +26,7 @@ E.g.
 !| Unique ID #
 !| Asset Variation
 !| Full Name
-!style="text-align:right;"| Description
+! style="text-align:right;"| Description
 |-
 | SM
 | Brick
