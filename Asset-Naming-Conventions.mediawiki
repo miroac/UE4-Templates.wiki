@@ -19,7 +19,7 @@ Each asset name will follow the same basic format:
 
 E.g.
 
-{| class="wikitable" border="2" style="border-collapse:collapse"
+{| class="wikitable" style="border-collapse:collapse"
 |-
 ! scope="col"| Asset Type
 ! scope="col"| Asset Name
