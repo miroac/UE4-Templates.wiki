@@ -185,14 +185,15 @@ Maps should be organised together with their Master Level and all their associat
 
 An example of this can be found below:
 
-| Example Maps |
-| --- |
-| .../Maps/Scene_01/Sc_01_MasterMap |
-| .../Maps/Scene_01/Sc_01_Terrain |
-| .../Maps/Scene_01/Sc_01_Buildings |
-| .../Maps/Scene_01/Sc_01_Lighting |
-| .../Maps/Scene_01/Sc_01_Props |
-| .../Maps/Scene_01/Sc_01_Effects |
+{|
+!| Example Maps
+| .../Maps/Scene_01/Sc_01_MasterMap
+| .../Maps/Scene_01/Sc_01_Terrain
+| .../Maps/Scene_01/Sc_01_Buildings
+| .../Maps/Scene_01/Sc_01_Lighting
+| .../Maps/Scene_01/Sc_01_Props
+| .../Maps/Scene_01/Sc_01_Effects
+|}
 
 Depending on your project and needs you should setup a naming convention that makes sense to your team/project requirements.
 
