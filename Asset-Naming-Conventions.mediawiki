@@ -19,6 +19,24 @@ Each asset name will follow the same basic format:
 
 E.g.
 
+{| class="wikitable"
+|-
+! scope="col"| Asset Type
+! scope="col"| Asset Name
+! scope="col"| Unique ID #
+! scope="col"| Asset Variation
+! scope="col"| Full Name
+! scope="col"| Description
+|-
+| SM
+| Brick
+| 01
+| N/A
+| SM_Brick_01
+| First brick static mesh
+|}
+
+
 | Asset Type | Asset Name | Unique ID # | Asset Variation | Full Name | Description |
 | --- | --- | --- | --- | --- | --- |
 | SM | Brick | 01 | N/A | SM_Brick_01 | First brick static mesh |
