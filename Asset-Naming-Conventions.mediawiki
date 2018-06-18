@@ -6,31 +6,11 @@ This page will start with the general structure of naming conventions, the folde
 
 ''' Contents '''
 
-**[Standard Conventions](https://github.com/miroac/UE4-Templates/wiki/Asset-Naming-Conventions#standard-conventions)**
-
-**[Asset Folders](https://github.com/miroac/UE4-Templates/wiki/Asset-Naming-Conventions#asset-folders)**
-
-* [General Folders](https://github.com/miroac/UE4-Templates/wiki/Asset-Naming-Conventions#general-folders)
-
-* [Maps](https://github.com/miroac/UE4-Templates/wiki/Asset-Naming-Conventions#maps)
-
-* [Sub-Folders](https://github.com/miroac/UE4-Templates/wiki/Asset-Naming-Conventions#sub-folder-directories)
-
-* [Marketplace Assets](https://github.com/miroac/UE4-Templates/wiki/Asset-Naming-Conventions#marketplace-assets)
-
-**[Asset Types](https://github.com/miroac/UE4-Templates/wiki/Asset-Naming-Conventions#asset-types)**
-
-* [Geometry/Meshes](https://github.com/miroac/UE4-Templates/wiki/Asset-Naming-Conventions#meshes)
-
-* [Static Meshes](https://github.com/miroac/UE4-Templates/wiki/Asset-Naming-Conventions#static-meshes
-)
 
 
+----
 
-
-***
-
-***
+----
 
 # Standard Conventions
 
