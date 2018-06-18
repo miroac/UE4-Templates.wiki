@@ -76,7 +76,7 @@ The type of variations to expect per asset type will be listed in the section sp
 
 Below we will list the folders for a standard project then the sub-folders you will create when making a new asset.
 
-## General Folders
+== General Folders ==
 
 All folder paths listed below start from the Content Folder so Content/ will be omitted from the Folder Path section of the table below:
 
@@ -114,7 +114,7 @@ All folder paths listed below start from the Content Folder so Content/ will be 
 | Vehicles/ | This folder is for storing your vehicle meshes, materials and textures |
 | Weapons/ | This folder is for storing your weapon meshes, materials and textures |
 
-## Maps
+== Maps ==
 
 Maps should be organised together with their Master Level and all their associated Sub-Levels.
 
@@ -139,7 +139,7 @@ The above examples followed the naming convention shown below:
 
 **_Sc_01_** _ **_MasterMap_** - Master Map with abbreviations
 
-## Sub-folder Directories
+== Sub-folder Directories ==
 
 Each asset will have a main folder and a number of sub-folders based on what is required for that asset.
 
@@ -161,7 +161,7 @@ An example of this can be seen in the images below as they would be organised in
 
 [[images/groupfolders.gif]]
 
-## Marketplace Assets
+== Marketplace Assets ==
 
 Marketplace Packs should be deliberately separated from the rest of the project so that you can keep your projects organised without multiple overlapping folder structures causing conflicts.
 
@@ -169,9 +169,9 @@ Marketplace Packs should be deliberately separated from the rest of the project 
 
 ***
 
-# Asset Types
+= Asset Types =
 
-## Meshes
+== Meshes ==
 
 This section will outline the naming conventions for the standard types of Meshes/Geometry you would use in the editor.
 
@@ -188,12 +188,12 @@ The standard naming convention for these assets are as follows:
 | SM | ExampleName | 01 | PhysicsAsset | This is for Physics Assets that are assigned to a skeleton |
 | SM | ExampleName | 01 | N/A | This is for Static Mesh assets |
 
-### Static Meshes
+== Static Meshes ===
 
-### Destruction Meshes
+=== Destruction Meshes ===
 
-### Skeletal Meshes
+=== Skeletal Meshes ===
 
-### Alembic Caches
+=== Alembic Caches ===
 
 
