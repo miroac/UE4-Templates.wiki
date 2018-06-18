@@ -21,8 +21,8 @@ E.g.
 
 {| 
 |- 
-! scope="col" | Asset Type
-! scope="col" | Asset Name
+!| Asset Type
+!| Asset Name
 ! scope="col" | Unique ID #
 ! scope="col" | Asset Variation
 ! scope="col" | Full Name
