@@ -205,11 +205,11 @@ Depending on your project and needs you should setup a naming convention that ma
 
 The above examples followed the naming convention shown below:
 
-**_Map Folder_** _ **_Map Type_** - Naming Convention
+''''Map Folder'''' _ ''''Map Type'''' - Naming Convention
 
-**_Scene 01_** _ **_MasterMap_** - Breakdown of Master Map
+''''Scene 01'''' _ ''''MasterMap'''' - Breakdown of Master Map
 
-**_Sc_01_** _ **_MasterMap_** - Master Map with abbreviations
+''''Sc_01'''' _ ''''MasterMap'''' - Master Map with abbreviations
 
 == Sub-folder Directories ==
 
