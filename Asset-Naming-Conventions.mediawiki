@@ -347,6 +347,7 @@ But if it is a unique item you can simply exclude the Unique ID number like belo
 Destructible Meshes require a static mesh to be created so their names are derived from the Static Mesh they are created from.
 
 Destructible Meshes use the following naming convention:
+
 '''DM''' _ '''ParentStaticMeshName''' _ '''ParentStaticMeshUniqueID#''' _ '''UniqueLetterID'''
 
 Eg.
