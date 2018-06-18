@@ -15,7 +15,7 @@ __TOC__
 
 Each asset name will follow the same basic format:
 
-'''_AssetType_''' _ '''_AssetName_''' _ '''_UniqueID#_''' _ '''_AssetVariation_'''
+'''AssetType''' _ '''AssetName''' _ '''UniqueID#''' _ '''AssetVariation'''
 
 E.g.
 
