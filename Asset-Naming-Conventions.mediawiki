@@ -278,23 +278,23 @@ The standard naming convention for these assets are as follows:
 | N/A
 | This is for Skeletal Mesh assets that are assigned to a skeleton
 |-
-| SM
+| SK
 | ExampleName
 | 01
 | Skeleton
 | This is for Skeleton assets
 |-
-| SM
+| SK
 | ExampleName
 | 01
 | PhysicsAsset
 | This is for Physics Assets that are assigned to a skeleton
 |-
-| SM
+| AC
 | ExampleName
 | 01
 | N/A
-| This is for Static Mesh assets
+| This is for Alembic Geometry Caches
 |}
 
 === Static Meshes ===
