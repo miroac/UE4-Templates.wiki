@@ -205,11 +205,11 @@ Depending on your project and needs you should setup a naming convention that ma
 
 The above examples followed the naming convention shown below:
 
-''''Map Folder'''' _ ''''Map Type'''' - Naming Convention
+'''Map Folder''' _ '''Map Type''' - Naming Convention
 
-''''Scene 01'''' _ ''''MasterMap'''' - Breakdown of Master Map
+'''Scene 01''' _ '''MasterMap''' - Breakdown of Master Map
 
-''''Sc_01'''' _ ''''MasterMap'''' - Master Map with abbreviations
+'''Sc_01''' _ '''MasterMap''' - Master Map with abbreviations
 
 == Sub-folder Directories ==
 
@@ -251,14 +251,49 @@ The standard naming convention for these assets are as follows:
 
 **_AssetType_** _ **_AssetName_** _ **_UniqueID#_** _ **_AssetVariation_**
 
-| Asset Type | Asset Name | Unique ID # | Asset Variation | Description |
-| --- | --- | --- | --- | --- |
-| SM | ExampleName | 01 | N/A | This is for Static Mesh assets |
-| DM | ExampleName | 01 | N/A | This is for Destructible Mesh assets |
-| SK | ExampleName | 01 | N/A | This is for Skeletal Mesh assets that are assigned to a skeleton |
-| SM | ExampleName | 01 | Skeleton | This is for Skeleton assets |
-| SM | ExampleName | 01 | PhysicsAsset | This is for Physics Assets that are assigned to a skeleton |
-| SM | ExampleName | 01 | N/A | This is for Static Mesh assets |
+{|
+!| Asset Type
+!| Asset Name
+!| Unique ID #
+!| Asset Variation
+!| Description
+|-
+| SM
+| ExampleName
+| 01
+| N/A
+| This is for Static Mesh assets
+|-
+| DM
+| ExampleName
+| 01
+| N/A
+| This is for Destructible Mesh assets
+|-
+| SK
+| ExampleName
+| 01
+| N/A
+| This is for Skeletal Mesh assets that are assigned to a skeleton
+|-
+| SM
+| ExampleName
+| 01
+| Skeleton
+| This is for Skeleton assets
+|-
+| SM
+| ExampleName
+| 01
+| PhysicsAsset
+| This is for Physics Assets that are assigned to a skeleton
+|-
+| SM
+| ExampleName
+| 01
+| N/A
+| This is for Static Mesh assets
+|}
 
 === Static Meshes ===
 
