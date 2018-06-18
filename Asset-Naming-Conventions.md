@@ -8,6 +8,10 @@ This page will start with the general structure of naming conventions, the folde
 
 **[Standard Conventions](https://github.com/miroac/UE4-Templates/wiki/Asset-Naming-Conventions#standard-conventions)**
 
+**[Asset Folders](https://github.com/miroac/UE4-Templates/wiki/Asset-Naming-Conventions#asset-folders)**
+
+* [General Folders](https://github.com/miroac/UE4-Templates/wiki/Asset-Naming-Conventions#general-folders)
+
 
 ***
 
