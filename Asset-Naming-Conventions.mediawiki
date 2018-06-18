@@ -49,9 +49,7 @@ E.g.
 | T_Brick_01_D
 | First brick diffuse texture
 |-
-| T
-| Brick
-| 01
+| T | Brick | 01
 | N 
 | T_Brick_01_N
 | First brick normal texture
