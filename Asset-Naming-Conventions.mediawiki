@@ -20,8 +20,8 @@ Each asset name will follow the same basic format:
 E.g.
 
 {| class="wikitable" style="border-collapse:collapse"
-|- style="text-align:left;"
-! scope="col"| Asset Type
+|- 
+! scope="col" style="text-align:left;"| Asset Type
 ! scope="col"| Asset Name
 ! scope="col"| Unique ID #
 ! scope="col"| Asset Variation
