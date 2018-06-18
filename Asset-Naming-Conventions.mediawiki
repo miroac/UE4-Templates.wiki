@@ -251,7 +251,7 @@ This section will outline the naming conventions for the standard types of Meshe
 
 The standard naming convention for these assets are as follows:
 
-**_AssetType_** _ **_AssetName_** _ **_UniqueID#_** _ **_AssetVariation_**
+'''AssetType''' _ '''AssetName''' _ '''UniqueID#''' _ '''AssetVariation'''
 
 {|
 !| Asset Type
