@@ -188,7 +188,7 @@ The standard naming convention for these assets are as follows:
 | SM | ExampleName | 01 | PhysicsAsset | This is for Physics Assets that are assigned to a skeleton |
 | SM | ExampleName | 01 | N/A | This is for Static Mesh assets |
 
-== Static Meshes ===
+=== Static Meshes ===
 
 === Destruction Meshes ===
 
