@@ -157,7 +157,7 @@ All folder paths listed below start from the Content Folder so Content/ will be 
 | Gameplay/
 | This folder is for all your Gameplay elements for any runtime 
 |-
-| Maps
+| Maps/
 | This folder is for storing your persistent and sublevels 
 |-
 | Marketplace/
