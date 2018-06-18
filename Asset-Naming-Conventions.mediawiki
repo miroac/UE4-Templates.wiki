@@ -172,7 +172,8 @@ All folder paths listed below start from the Content Folder so Content/ will be 
 | UI/
 | This folder is for the UI assets such as UMG, textures, materials and even sound files 
 |-
-| Vehicles/ | This folder is for storing your vehicle meshes, materials and textures |
+| Vehicles/
+| This folder is for storing your vehicle meshes, materials and textures |
 |-
 | Weapons/
 | This folder is for storing your weapon meshes, materials and textures
