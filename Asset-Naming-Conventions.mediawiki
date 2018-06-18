@@ -187,11 +187,17 @@ An example of this can be found below:
 
 {|
 !| Example Maps
+|-
 | .../Maps/Scene_01/Sc_01_MasterMap
+|-
 | .../Maps/Scene_01/Sc_01_Terrain
+|-
 | .../Maps/Scene_01/Sc_01_Buildings
+|-
 | .../Maps/Scene_01/Sc_01_Lighting
+|-
 | .../Maps/Scene_01/Sc_01_Props
+|-
 | .../Maps/Scene_01/Sc_01_Effects
 |}
 
