@@ -6,7 +6,7 @@ This page will start with the general structure of naming conventions, the folde
 
 #### Contents
 
-* [Standard Conventions][#standard-conventions]
+* [Standard Conventions](https://github.com/miroac/UE4-Templates/wiki/Asset-Naming-Conventions#standard-conventions)
 
 
 ***
