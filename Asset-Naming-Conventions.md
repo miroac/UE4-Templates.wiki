@@ -18,6 +18,15 @@ This page will start with the general structure of naming conventions, the folde
 
 * [Marketplace Assets](https://github.com/miroac/UE4-Templates/wiki/Asset-Naming-Conventions#marketplace-assets)
 
+**[Asset Types](https://github.com/miroac/UE4-Templates/wiki/Asset-Naming-Conventions#asset-types)**
+
+* [Geometry/Meshes](https://github.com/miroac/UE4-Templates/wiki/Asset-Naming-Conventions#meshes)
+
+** [Static Meshes](https://github.com/miroac/UE4-Templates/wiki/Asset-Naming-Conventions#static-meshes
+)
+
+
+
 
 ***
 
