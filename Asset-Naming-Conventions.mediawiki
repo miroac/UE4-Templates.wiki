@@ -21,7 +21,7 @@ E.g.
 
 {| 
 |- 
-! style="text-align:left;"| Asset Type
+! style="text-align:center;"| Asset Type
 !| Asset Name
 ! scope="col" | Unique ID #
 ! scope="col" | Asset Variation
