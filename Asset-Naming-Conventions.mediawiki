@@ -221,6 +221,30 @@ The sub-folders that you would create under the main folder for an asset can be 
 !| Main Folder Name
 !| Sub-Folder Name
 !| Assets to Store
+|-
+| Example Name
+| Animations
+| Animations, Blendspaces, Anim Blueprints, etc
+|-
+| Example Name
+| Blueprints
+| Blueprints for this asset
+|-
+| Example Name
+| Effects
+| Effects assets for this asset
+|-
+| Example Name
+| Meshes
+| Any Static, Skeletal or Destruction meshes
+|-
+| Example Name
+| Materials
+| Material Instances and unique materials for this asset
+|-
+| Example Name
+| Textures
+| Unique Textures for this asset
 |}
 
 Using some common sense it is obvious that the Main Folder could be for a specifically individual asset such as "Hero Character" or "Hero Statue", but it could also be used for grouping assets together that relate to each other such as "Swords", "Rocks", "Walls", etc.
