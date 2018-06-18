@@ -324,7 +324,7 @@ The standard naming convention for these assets are as follows:
 === Static Meshes ===
 
 Static Meshes follow a rather simple format as shown below:
-'''SM''' _ '''Example Name ''' _ '''Unique ID #'''
+'''SM''' _ '''AssetNane''' _ '''UniqueID#'''
 
 Eg.
 
