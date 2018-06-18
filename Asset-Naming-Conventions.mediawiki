@@ -23,10 +23,10 @@ E.g.
 |- 
 ! style="text-align:right;"| Asset Type
 !| Asset Name
-! scope="col" | Unique ID #
-! scope="col" | Asset Variation
-! scope="col" | Full Name
-! scope="col" | Description
+!| Unique ID #
+!| Asset Variation
+!| Full Name
+!| Description
 |-
 | SM
 | Brick
