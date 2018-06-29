@@ -382,7 +382,21 @@ You can exclude the Unique ID number if it is a unique cache.
 
 == Materials ==
 
+Basic
+
+Normal Material:
+
+M_ Material Name _ Version Number
+
+Material Instance:
+
+MI _ Material Name _ Version Number
+
 == Textures ==
+
+Just use normal texture naming conventions from Epic:
+
+https://wiki.unrealengine.com/Assets_Naming_Convention
 
 === Masks ===
 
