@@ -364,7 +364,7 @@ DM_Brick_01_B
 
 === Skeletal Meshes ===
 
-
+Skeletal Meshes comprise the Skeleton, Mesh and Physics Asset for a skeletal actor.
 
 === Alembic Caches ===
 
