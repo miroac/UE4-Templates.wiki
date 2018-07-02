@@ -215,6 +215,8 @@ The above examples followed the naming convention shown below:
 
 '''Sc_01''' _ '''MasterMap''' - Master Map with abbreviations
 
+----
+
 == Sub-folder Directories ==
 
 Each asset will have a main folder and a number of sub-folders based on what is required for that asset.
@@ -263,9 +265,13 @@ An example of this can be seen in the images below as they would be organised in
 
 [[images/groupfolders.gif]]
 
+----
+
 == Marketplace Assets ==
 
 Marketplace Packs should be deliberately separated from the rest of the project so that you can keep your projects organised without multiple overlapping folder structures causing conflicts.
+
+----
 
 ----
 
