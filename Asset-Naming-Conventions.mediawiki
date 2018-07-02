@@ -384,15 +384,46 @@ You can exclude the Unique ID number if it is a unique cache.
 
 == Materials ==
 
-Basic
+The section comprised of MAterials, Material Instances, Material Fuctions, Material Layers, Material Layer Blends and Material Parameter Collections.
 
-Normal Material:
+The naming conventions for the Material Asset are shown below:
 
-M_ Material Name _ Version Number
-
-Material Instance:
-
-MI _ Material Name _ Version Number
+{|
+!| Asset Type
+!| Asset Name
+!| Unique ID #
+!| Asset Description
+|-
+| M
+| ExampleName
+| 01
+| Material asset
+|-
+| MI
+| ExampleName
+| 01
+| Material Instance asset
+|-
+| MF
+| ExampleName
+| 01
+| Material Function asset (the Unique ID # may or may not be required. Use common sense in this regard)
+|-
+| ML
+| ExampleName
+| 01
+| Material Layer asset
+|-
+| MLB
+| ExampleName
+| 01
+| Material Layer Blend asset (the Unique ID # may or may not be required. Use common sense in this regard)
+|-
+| MPC
+| Example Name
+| N/A
+| Material Parameter Collection. Usually a Parameter Collection does not require an Unique ID as you will be creating only a limited number of them
+|}
 
 == Textures ==
 
