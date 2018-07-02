@@ -76,6 +76,8 @@ The type of variations to expect per asset type will be listed in the section sp
 
 Below we will list the folders for a standard project then the sub-folders you will create when making a new asset.
 
+----
+
 == General Folders ==
 
 All folder paths listed below start from the Content Folder so Content/ will be omitted from the Folder Path section of the table below:
@@ -178,6 +180,8 @@ All folder paths listed below start from the Content Folder so Content/ will be 
 | Weapons/
 | This folder is for storing your weapon meshes, materials and textures
 |}
+
+----
 
 == Maps ==
 
