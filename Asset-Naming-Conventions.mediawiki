@@ -386,6 +386,9 @@ You can exclude the Unique ID number if it is a unique cache.
 
 The section comprised of MAterials, Material Instances, Material Fuctions, Material Layers, Material Layer Blends and Material Parameter Collections.
 
+Material assets follow the standard format as shown below:
+'''AssetType''' _ '''AssetName''' _ '''UniqueID#'''
+
 The naming conventions for the Material Asset are shown below:
 
 {|
@@ -427,9 +430,118 @@ The naming conventions for the Material Asset are shown below:
 
 == Textures ==
 
-Just use normal texture naming conventions from Epic:
+Due to the wide range of textures that are required by a project the list found below is rather extensive.
 
-https://wiki.unrealengine.com/Assets_Naming_Convention
+Many of these textures should be packed into Mask channels instead of individual textures. But for edge cases below is a full list of the potential textures and their variations.
+
+In the description, those that end with (M) are maps that should be packed into a Mask where possible.
+
+Texture assets follow the standard format as shown below:
+'''AssetType''' _ '''AssetName''' _ '''UniqueID#''' _ '''TextureVariation'''
+
+{|
+!| Asset Type
+!| Asset Name
+!| Unique ID #
+!| Texture Variation
+!| Variation Description
+|-
+| T
+| Example Name
+| 01
+| D
+| Diffuse Map
+|-
+| T
+| Example Name
+| 01
+| N
+| Normal Map
+|-
+| T
+| Example Name
+| 01
+| BN
+| Bent Normal Map
+|-
+| T
+| Example Name
+| 01
+| MT
+| Metallic Map (M)
+|-
+| T
+| Example Name
+| 01
+| S
+| Specular Map (M)
+|-
+| T
+| Example Name
+| 01
+| R
+| Roughness Map (M)
+|-
+| T
+| Example Name
+| 01
+| O
+| Opacity Map (M)
+|-
+| T
+| Example Name
+| 01
+| H
+| Height Map (M)
+|-
+| T
+| Example Name
+| 01
+| FM
+| Flow Map
+|-
+| T
+| Example Name
+| 01
+| AO
+| Ambient Occlusion Map (M)
+|-
+| T
+| Example Name
+| 01
+| SS
+| Subsurface Opacity Map (M)
+|-
+| T
+| Example Name
+| 01
+| CV
+| Cavity Map
+|-
+| T
+| Example Name
+| 01
+| VT
+| Vertex Map
+|-
+| T
+| Example Name
+| 01
+| VT_N
+| Vertex Normal Map
+|-
+| T
+| Example Name
+| 01
+| M
+| Mask Map
+|-
+| T
+| Example Name
+| 01
+| CM
+| Cube Map
+|}
 
 === Masks ===
 
