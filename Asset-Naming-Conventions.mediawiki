@@ -366,6 +366,8 @@ DM_Brick_01_B
 
 Skeletal Meshes comprise the Skeleton, Mesh and Physics Asset for a skeletal actor.
 
+The name of the Skeletal Mesh may be separated from the name of a Skeleton and their Physics Assets. Simply due to the fact that you may want to share a Skeleton across multiple Skeletal Meshes to to share animations and animation blueprints.
+
 === Alembic Caches ===
 
 Alembic Caches follow the naming conventions of the Static and Skeletal Meshes unless you are imported them as a Geometry Cache.
