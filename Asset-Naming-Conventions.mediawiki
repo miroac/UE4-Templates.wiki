@@ -265,9 +265,9 @@ Marketplace Packs should be deliberately separated from the rest of the project 
 
 ----
 
-----
-
 = Asset Types =
+
+----
 
 == Meshes ==
 
@@ -382,6 +382,8 @@ GC_ExampleName_01
 
 You can exclude the Unique ID number if it is a unique cache.
 
+----
+
 == Materials ==
 
 The section comprised of MAterials, Material Instances, Material Fuctions, Material Layers, Material Layer Blends and Material Parameter Collections.
@@ -427,6 +429,8 @@ The naming conventions for the Material Asset are shown below:
 | N/A
 | Material Parameter Collection. Usually a Parameter Collection does not require an Unique ID as you will be creating only a limited number of them
 |}
+
+----
 
 == Textures ==
 
@@ -573,7 +577,11 @@ Other asset types other than the standard textures use the above "Texture Variat
 
 === Masks ===
 
+----
+
 == Animations ==
+
+----
 
 == Blueprints ==
 
@@ -583,11 +591,19 @@ Other asset types other than the standard textures use the above "Texture Variat
 
 === Artificial Intelligence ===
 
+----
+
 == Animation Sequences ==
+
+----
 
 == Particles/Effects ==
 
+----
+
 == Sounds ==
+
+----
 
 == Plugins ==
 
