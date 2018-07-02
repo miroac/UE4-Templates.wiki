@@ -535,12 +535,40 @@ Texture assets follow the standard format as shown below:
 | 01
 | M
 | Mask Map
+|}
+
+Other asset types other than the standard textures use the above "Texture Variations" as above.
+
+{|
+!| Asset Type
+!| Asset Name
+!| Unique ID #
+!| Texture Variation
+!| Asset Type Description
 |-
-| T
-| Example Name
+| RT
+| ExampleName
 | 01
-| CM
-| Cube Map
+| As above
+| Render Target asset
+|-
+| TC
+| ExampleName
+| 01
+| As above
+| Cube Map asset
+|-
+| SS
+| ExampleName
+| 01
+| As above
+| Sprite Sheet Map asset
+|-
+| SP
+| ExampleName
+| 01
+| As above
+| Single Sprite Map asset
 |}
 
 === Masks ===
