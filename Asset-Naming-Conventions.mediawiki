@@ -585,7 +585,27 @@ Other asset types other than the standard textures use the above "Texture Variat
 | Single Sprite Map asset
 |}
 
+Below is an example of the textures you might find for a simple rock asset:
+
+* T_Rock_01_D - Rock Diffuse Map
+
+* T_Rock_01_N - Rock Normal Map
+
+* T_Rock_01_MT - Rock Metallic Map
+
+* T_Rock_01_S - Rock Specular Map
+
+* T_Rock_01_R - Rock Roughness Map
+
+* T_Rock_01_AO - Ambient Occlusion Map
+
+As you can see without merging numerous textures into a Masks Map, the above asset has more textures than it should for a simple asset.
+
 === Masks ===
+
+This section shows an example of how you should pack your mask channels. Note that you need to determine how you are going to pack your masks at the start of the project, because when making any Master Materials you need to know what will be in your mask materials.
+
+This can sometimes be an issue when you get textures from the Marketplace, so there is a tool for re-packing Masks inside the editor that can be bought for $5 on Gumroad: [https://gumroad.com/l/xEvk UE4 Texture Packer]
 
 ----
 
