@@ -798,6 +798,36 @@ This section will show the naming conventions for the Blueprint Utility actors a
 
 === Artificial Intelligence ===
 
+This section will show the naming conventions for the Artificial Intelligence asset as seen below:
+
+'''Asset Type''' _ '''Asset Name'''
+
+{|
+!| Asset Type
+!| Asset Name
+!| Asset Description
+|-
+| BT
+| ExampleName
+| Behaviour Tree
+|-
+| BB
+| ExampleName
+| Blackboard
+|-
+| BTT
+| ExampleName
+| Behaviour Tree Tasks
+|-
+| BTD
+| ExampleName
+| Behaviour Tree Decorator
+|-
+| BTS
+| ExampleName
+| Behaviour Tree Service
+|}
+
 ----
 
 == Animation Sequences ==
