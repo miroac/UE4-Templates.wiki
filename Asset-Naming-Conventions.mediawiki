@@ -762,7 +762,39 @@ Below shows the naming convention for Blueprint classes:
 
 === Blueprint Utilities ===
 
+This section will show the naming conventions for the Blueprint Utility actors as seen below:
 
+'''Asset Type''' _ '''Asset Name'''
+
+{|
+!| Asset Type
+!| Asset Name
+!| Asset Description
+|-
+| BFL
+| ExampleName
+| Blueprint Function Library
+|-
+| BML
+| ExampleName
+| Blueprint Macro Library
+|-
+| BI
+| ExampleName
+| Blueprint Interface
+|-
+| E
+| ExampleName
+| Enumeration (Enum)
+|-
+| ST
+| ExampleName
+| Struct
+|-
+| DT
+| ExampleName
+| Data Table
+|}
 
 === Artificial Intelligence ===
 
