@@ -605,7 +605,7 @@ As you can see without merging numerous textures into a Masks Map, the above ass
 
 This section shows an example of how you should pack your mask channels. Note that you need to determine how you are going to pack your masks at the start of the project, because when making any Master Materials you need to know what will be in your mask materials.
 
-This can sometimes be an issue when you get textures from the Marketplace, so there is a tool for re-packing Masks inside the editor that can be bought for $5 on Gumroad: [https://gumroad.com/l/xEvk UE4 Texture Packer]
+This can sometimes be an issue when you get textures from the Marketplace, so there is a tool for re-packing Masks inside the editor that can be bought for $5 on Gumroad: [https://gumroad.com/l/xEvk UE4 Texture Packer] but is also included in this template for free.
 
 ----
 
