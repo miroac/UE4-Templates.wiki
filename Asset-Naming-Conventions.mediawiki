@@ -617,7 +617,7 @@ The name of your animation sequences should follow a standard naming conventions
 
 The standard convention should be as follows:
 
-'''Asset Type''' _ '''Asset Name''' _ '''Unique ID #''''
+'''Asset Type''' _ '''Asset Name''' _ '''Unique ID #'''
 
 {|
 !| Asset Type
@@ -645,6 +645,10 @@ The standard convention should be as follows:
 | N/A
 | Aim Offset (can be 1d or 2d)
 |}
+
+Animation names should be given a short hand depending on the project. For a biped this could be changing Forward, Backward, Left and Right to fwd, bwd, lt and rt.
+
+Animation Blueprints are not included here as they are covered in the Blueprints section.
 
 ----
 
