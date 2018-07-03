@@ -605,6 +605,28 @@ As you can see without merging numerous textures into a Masks Map, the above ass
 
 This section shows an example of how you should pack your mask channels. Note that you need to determine how you are going to pack your masks at the start of the project, because when making any Master Materials you need to know what will be in your mask materials.
 
+'''NOTE:''' Where possible your Masks should use three (Red, Green, Blue) channels, as it is just as efficient to have two textures with three channels as it is to have one texture with an Alpha channel.
+
+Example of Masks:
+
+RGB Masks for Characters:
+
+* R = Metallic
+* G = Roughness
+* B = Subsurface Opacity
+
+RGB Masks for Character Hair:
+
+* R = Hair Alpha
+* G = Specular/Roughness Map
+* B = Anisotropic Direction Map
+
+RGB Mask for Environment/Props:
+
+* R = Metallic
+* G = Roughness
+* B = Ambient Oclusion
+
 This can sometimes be an issue when you get textures from the Marketplace, so there is a tool for re-packing Masks inside the editor that can be bought for $5 on Gumroad: [https://gumroad.com/l/xEvk UE4 Texture Packer] but is also included in this template for free.
 
 ----
