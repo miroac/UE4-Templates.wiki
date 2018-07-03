@@ -694,9 +694,53 @@ Below shows the naming convention for Blueprint classes:
 | N/A
 | PC
 | Blueprint Player Controller (should not require Unique ID # due to unique name)
+|-
+| BP
+| ExampleName
+| N/A
+| AI
+| Blueprint AI Controller (should not require Unique ID # due to unique name)
+|-
+| BP
+| ExampleName
+| 01
+| AC
+| Blueprint Actor Component (Unique ID # may or may not be required)
+|-
+| BP
+| ExampleName
+| 01
+| SC
+| Blueprint Scene Component (Unique ID # may or may not be required)
+|-
+| BP
+| ExampleName
+| N/A
+| GI
+| Blueprint Game Instance (should have unique name and only one instance per project)
+|-
+| BP
+| ExampleName
+| N/A
+| GM
+| Blueprint Game Mode (should have unique name)
+|-
+| ABP
+| ExampleName
+| N/A
+| N/A
+| Animation Blueprint
+|-
+| WB
+| ExampleName
+| N/A
+| N/A
+| Widget Blueprint
 |}
 
 === Blueprint Utilities ===
+
+
 
 === Artificial Intelligence ===
 
