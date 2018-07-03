@@ -654,7 +654,47 @@ Animation Blueprints are not included here as they are covered in the Blueprints
 
 == Blueprints ==
 
+This section will outline how to name many generic blueprint types and should be used as a base line to build upon.
+
 === Blueprint Classes ===
+
+This section will show the naming conventions for Blueprint classes that are used in the majority of projects, but note that this is just a base line and should be built upon depending on your project needs.
+
+Below shows the naming convention for Blueprint classes:
+
+'''Asset Type''' _ '''Asset Name''' _ '''Unique ID #''' _ '''Asset Variation'''
+
+{|
+!| Asset Type
+!| Asset Name
+!| Unique ID #
+!| Asset Variation
+!| Asset Description
+|-
+| BP
+| ExampleName
+| 01
+| N/A
+| Generic Blueprint Actor (Unique ID # may or may not be required)
+|-
+| BP
+| ExampleName
+| N/A
+| P
+| Blueprint Pawn (should not require Unique ID # due to unique name)
+|-
+| BP
+| ExampleName
+| N/A
+| CH
+| Blueprint Character (should not require Unique ID # due to unique name)
+|-
+| BP
+| ExampleName
+| N/A
+| PC
+| Blueprint Player Controller (should not require Unique ID # due to unique name)
+|}
 
 === Blueprint Utilities ===
 
