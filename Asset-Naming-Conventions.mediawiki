@@ -611,6 +611,41 @@ This can sometimes be an issue when you get textures from the Marketplace, so th
 
 == Animations ==
 
+Animation Asset include Animations Sequence, Animation Montages, Animation Blendshapes (1d or 2d) and Aim Offset assets.
+
+The name of your animation sequences should follow a standard naming conventions but should have an internal naming convention to shorten animation names.
+
+The standard convention should be as follows:
+
+'''Asset Type''' _ '''Asset Name''' _ '''Unique ID #''''
+
+{|
+!| Asset Type
+!| Asset Name
+!| Unique ID #
+!| Asset Description
+|-
+| AS
+| ExampleName
+| 01
+| Animation Sequence (Unique ID # should be used for when you have multiple variations of a single animation. Eg, Idle_01, Idle_02)
+|-
+| BS
+| ExampleName
+| N/A
+| Animation Blendspace (can be 1d or 2d)
+|-
+| AM
+| ExampleName
+| N/A
+| Animation Montage
+|-
+| AIM
+| ExampleName
+| N/A
+| Aim Offset (can be 1d or 2d)
+|}
+
 ----
 
 == Blueprints ==
