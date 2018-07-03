@@ -832,6 +832,46 @@ This section will show the naming conventions for the Artificial Intelligence as
 
 == Animation Sequences ==
 
+Animation Sequence should be organised into a Master Sequence and numerous Sub-Sequences so that it is possible to partition out work to different users. This is similar to splitting up Levels shown in the Maps section.
+
+The naming conventions for Level Sequences are as follows:
+
+'''Asset Type''' _ '''Shot Name''' _ '''Sub-Sequence Name'''
+
+{|
+!| Asset Type
+!| Shot Name
+!| Sub-Sequence Name
+!| Asset Description
+|-
+| LS
+| SH010
+| Master
+| Master Level Sequence where all Shot and Sub-Scene tracks are stored
+|-
+| LS
+| SH010
+| Cams
+| Camera Level Sequence track
+|-
+| LS
+| SH010
+| Characters
+| Characters Level Sequence track
+|-
+| LS
+| SH010
+| Effects
+| Effects Level Sequence track
+|-
+| LS
+| SH010
+| Lighting
+| Lighting Level Sequence track
+|}
+
+These naming conventions and layout are more of a guide that are more useful for cinematics. It will be necessary to establish project specific naming conventions for any other uses that are determined for Level Sequences depending on your project needs.
+
 ----
 
 == Particles/Effects ==
