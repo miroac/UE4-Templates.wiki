@@ -11,6 +11,8 @@ __TOC__
 
 ----
 
+<!-- ********************************************* Standard Conventions ********************************************* -->
+
 = Standard Conventions =
 
 Each asset name will follow the same basic format:
@@ -71,6 +73,8 @@ The type of variations to expect per asset type will be listed in the section sp
 ----
 
 ----
+
+<!-- ************************************************ Folders Section ************************************************ -->
 
 = Asset Folders =
 
@@ -183,6 +187,8 @@ All folder paths listed below start from the Content Folder so Content/ will be 
 
 ----
 
+<!-- ************************************************* Maps Section ************************************************* -->
+
 == Maps ==
 
 Maps should be organised together with their Master Level and all their associated Sub-Levels.
@@ -216,6 +222,8 @@ The above examples followed the naming convention shown below:
 '''Sc_01''' _ '''MasterMap''' - Master Map with abbreviations
 
 ----
+
+<!-- ********************************************** Sub-Folders Section ********************************************** -->
 
 == Sub-folder Directories ==
 
@@ -273,13 +281,15 @@ Marketplace Packs should be deliberately separated from the rest of the project 
 
 ----
 
-<!-- ******************************************** Asset Section ******************************************** -->
-
 ----
+
+<!-- ************************************************* Asset Section ************************************************* -->
 
 = Asset Types =
 
 ----
+
+<!-- ************************************************ Meshes Section ************************************************ -->
 
 == Meshes ==
 
@@ -333,6 +343,8 @@ The standard naming convention for these assets are as follows:
 | This is for Alembic Geometry Caches
 |}
 
+<!-- ********************************************* Static Meshes Section ********************************************* -->
+
 === Static Meshes ===
 
 Static Meshes follow a rather simple format as shown below:
@@ -374,11 +386,15 @@ DM_Brick_01_A
 
 DM_Brick_01_B
 
+<!-- ******************************************** Skeletal Meshes Section ******************************************** -->
+
 === Skeletal Meshes ===
 
 Skeletal Meshes comprise the Skeleton, Mesh and Physics Asset for a skeletal actor.
 
 The name of the Skeletal Mesh may be separated from the name of a Skeleton and their Physics Assets. Simply due to the fact that you may want to share a Skeleton across multiple Skeletal Meshes to to share animations and animation blueprints.
+
+<!-- ************************************************ Alembic Section ************************************************ -->
 
 === Alembic Caches ===
 
@@ -395,6 +411,8 @@ GC_ExampleName_01
 You can exclude the Unique ID number if it is a unique cache.
 
 ----
+
+<!-- *********************************************** Materials Section *********************************************** -->
 
 == Materials ==
 
@@ -443,6 +461,8 @@ The naming conventions for the Material Asset are shown below:
 |}
 
 ----
+
+<!-- *********************************************** Textures Section *********************************************** -->
 
 == Textures ==
 
@@ -605,6 +625,8 @@ As you can see without merging numerous textures into a Masks Map, the above ass
 
 === Masks ===
 
+<!-- ******************************************** Masks Section ******************************************** -->
+
 This section shows an example of how you should pack your mask channels. Note that you need to determine how you are going to pack your masks at the start of the project, because when making any Master Materials you need to know what will be in your mask materials.
 
 '''NOTE:''' Where possible your Masks should use three (Red, Green, Blue) channels, as it is just as efficient to have two textures with three channels as it is to have one texture with an Alpha channel.
@@ -632,6 +654,8 @@ RGB Mask for Environment/Props:
 This can sometimes be an issue when you get textures from the Marketplace, so there is a tool for re-packing Masks inside the editor that can be bought for $5 on Gumroad: [https://gumroad.com/l/xEvk UE4 Texture Packer] but is also included in this template for free.
 
 ----
+
+<!-- *********************************************** Animation Section *********************************************** -->
 
 == Animations ==
 
@@ -677,6 +701,8 @@ Animation Blueprints are not included here as they are covered in the Blueprints
 ----
 
 == Blueprints ==
+
+<!-- ********************************************** Blueprints Section ********************************************** -->
 
 This section will outline how to name many generic blueprint types and should be used as a base line to build upon.
 
@@ -762,6 +788,8 @@ Below shows the naming convention for Blueprint classes:
 | Widget Blueprint
 |}
 
+<!-- ****************************************** Blueprint Utilities Section ****************************************** -->
+
 === Blueprint Utilities ===
 
 This section will show the naming conventions for the Blueprint Utility actors as seen below:
@@ -798,6 +826,8 @@ This section will show the naming conventions for the Blueprint Utility actors a
 | Data Table
 |}
 
+<!-- ************************************************** AI Section ************************************************** -->
+
 === Artificial Intelligence ===
 
 This section will show the naming conventions for the Artificial Intelligence asset as seen below:
@@ -831,6 +861,8 @@ This section will show the naming conventions for the Artificial Intelligence as
 |}
 
 ----
+
+<!-- ****************************************** Animation Sequences Section ****************************************** -->
 
 == Animation Sequences ==
 
@@ -876,9 +908,7 @@ These naming conventions and layout are more of a guide that are more useful for
 
 ----
 
-== Particles/Effects ==
-
-At the moment 
+== Particles/Effects == 
 
 ----
 
