@@ -7,3 +7,24 @@ __TOC__
 
 == Metal Colours ==
 
+{|
+!| Number
+!| Name
+!| Hex Linear Code
+!| Hex sRBB Code
+|-
+| 01
+| Gold
+| FFB548FF
+| FFDC91FF
+|-
+| 02
+| Silver
+| F4EEE3FF
+| FAF7F2FF
+| -
+| 03
+| Copper
+|
+|
+|}
