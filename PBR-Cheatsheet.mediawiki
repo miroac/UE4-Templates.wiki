@@ -22,7 +22,7 @@ __TOC__
 | Silver
 | F4EEE3FF
 | FAF7F2FF
-| -
+|-
 | 03
 | Copper
 |
