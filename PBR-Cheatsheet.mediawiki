@@ -25,6 +25,21 @@ __TOC__
 |-
 | 03
 | Copper
-|
-|
+| F4A48BFF
+| FAD2C3FF
+|-
+| 04
+| Iron
+| 8B9290FF
+| C3C7C6FF
+|-
+| 05
+| Aluminum
+| E7EBEEFF
+| F5F6F8FF
+|-
+| 06
+| Bronze
+| 4F3621FF
+| 977F65FF
 |}
