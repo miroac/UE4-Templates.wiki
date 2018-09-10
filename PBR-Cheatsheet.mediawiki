@@ -1,6 +1,9 @@
-This page is just a quick run down on some cheatsheet information for putting together PBR materials that is collated over time via category:
+This page is just a quick run down on some cheatsheet information for putting together PBR materials that is collated over time via category.
 
-# Metals
+__TOC__
 
-## Metal Colours
+
+= Metals =
+
+== Metal Colours ==
 
